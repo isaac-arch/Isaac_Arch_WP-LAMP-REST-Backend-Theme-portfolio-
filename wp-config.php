@@ -1,0 +1,1 @@
+define('JWT_AUTH_SECRET_KEY', 'your_super_secret_key_here');
